@@ -1,0 +1,11 @@
+id;customer;date;item;qty;unitPrice;note
+101;Petr Novak;2026-02-20;Banany;3;29.90;ok
+102;Anna Dvorakova;2026-02-21;Energetak;50;19.90;SLEVA-XX
+103;Karel Maly;2026-01-22;Cement;2;159.00;pro babicku
+103;Lucie Sitancova;2026-03-03;Mleko;2;29.90;trvanlive
+104;Marek Ztraceny;2026-3-03;Zrcadlo;1;829.90;pri dovozu sleva na dopravu
+105;Lucie Kralova;2026-02-22;Nuz;1;499.00;!!!
+106;Mirek Vesely;2026-02-22;Jablka;-1;19.00;puvod v EU
+107;Nataša Cafourkova;2026-02-22;Papirove kapesniky;1;-19.00;xxx
+108;Simona Vesela;2026-02-23;Banany;999;29.90;VIP!!!
+109a;Bedřich Dřevák;2026-01-21;Laptop;50;29000.00;Vybaveni ministerstva
